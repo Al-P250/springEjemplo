@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "SpringFirst",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
